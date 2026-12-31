@@ -23,7 +23,7 @@ document.addEventListener('focusin', e => { if (!e.target.closest('header')) sho
 
 const fields = {
   trigger: ['What triggered a scan?', 'The red sweep illustrates a camera-based trigger. On the ship, a scan began when the model’s confidence score for ice exceeded a preset threshold.'],
-  sensors: ['Which sensors fed the system?', 'I used ROS to collect GPS, LiDAR and inertial measurement unit (IMU) readings alongside images from a GoPro and other cameras.'],
+  sensors: ['How did the sensor feeds come together?', 'ROS collected data from every sensor in the ice detection system. One onboard computer received GPS, IMU and LiDAR readings along with images from a GoPro and other cameras.'],
   display: ['What could operators control?', 'From the dashboard, operators could start or stop data collection, move the camera cover and cycle power to the onboard computer.']
 };
 const note = $('#fieldnote');

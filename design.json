@@ -1,5 +1,5 @@
 {
-  "name": "Osama Khadim — From sensor to screen",
+  "name": "Osama Khadim — Sensors, controls & software",
   "intent": "An offshore research case opens the site. Separate dated employment history from the six repository projects. Skills link to examples in either section.",
   "color": {
     "ground": "#F3F3ED", "employment": "#102F2B", "employmentLinks": "#FF8551", "paper": "#FFFFFF", "ink": "#141514", "muted": "#4B514F",
@@ -9,7 +9,7 @@
   "type": {
     "body": "Inter Tight Variable, 18px desktop / 17px phone",
     "technical": "IBM Plex Mono Regular, 12–18px",
-    "h1": "min(6.91vw, 119px), mobile min(14.35vw, 86px), weight 775, tracking -0.021em",
+    "h1": "min(4.94vw, 84px), mobile min(10.35vw, 68px), weight 775, tracking -0.021em",
     "h2": "clamp(42px, 4.1vw, 70px), weight 730",
     "h3": "clamp(24px, 2.1vw, 34px)"
   },
@@ -21,7 +21,7 @@
   "components": {
     "scan": "Conceptual only. Red sector, green and corner marks for contact. The actual scan trigger was camera-based.",
     "annotation": "Activate a target or corresponding note button. Retain text until replaced or dismissed. Escape restores focus.",
-    "history": "Five terms grouped by team. Align dates, roles and contributions in columns of 22%, 33% and 45%. Stack the three fields on phones.",
+    "history": "Five terms grouped by team. Align dates, roles and contributions in columns of 22%, 33% and 45%. Stack the three fields on phones. Show one role overview and a native disclosure with action-led accomplishment bullets per team.",
     "index": "Only repository projects appear here. Filter by hardware, software or data. A skills link reveals its target even when filtered.",
     "skillIndex": "Four disciplines. Each has a compact tool list and a direct link to evidence.",
     "packet": "Use the documented nominal packet from the virtual CubeSat repository. Active byte has inverted colors and an accent rule.",

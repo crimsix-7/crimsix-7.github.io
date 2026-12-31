@@ -10,7 +10,7 @@
 body{margin:0;overflow-wrap:anywhere;background:var(--ground);color:var(--ink);font:450 18px/1.5 InterTight,Arial,sans-serif}
 h1,h2,h3,h4,p,figure,ol{margin:0}
 h1,h2,h3,h4{line-height:1.03;letter-spacing:-.019em;text-wrap:balance}
-h1{font-size:min(6.91vw,119px);font-weight:775;letter-spacing:-.021em;word-spacing:.036em;line-height:.99}
+h1{font-size:min(4.94vw,84px);font-weight:775;letter-spacing:-.021em;word-spacing:.036em;line-height:.99}
 h2{font-size:clamp(42px,4.1vw,70px);font-weight:730}
 h3{font-size:clamp(24px,2.1vw,34px)}
 h4{font-size:22px;margin-bottom:14px}
@@ -108,7 +108,7 @@ summary span{font:400 14px/1.5 var(--mono);color:var(--muted);margin-left:auto;l
 #experience :focus-visible,footer :focus-visible{outline-color:#ffad75}
 #experience .meta,.time,.position span{color:#bfccc3}
 .history .section-title{align-items:baseline;border-color:var(--ground)}
-.terms,.trace{padding:0;list-style:none}
+.terms{padding:0;list-style:none}
 .terms > li{
   display:grid;grid-template-columns:22% 33% 45%;
   padding-block:clamp(30px,3vw,52px);border-bottom:1px solid #4a625e
@@ -123,21 +123,21 @@ summary span{font:400 14px/1.5 var(--mono);color:var(--muted);margin-left:auto;l
 .position p,.position span{font-size:16px;line-height:1.4}
 .contribution{max-width:58ch;text-wrap:pretty}
 .contribution strong{font-weight:680}
-.contribution details{border:0;margin-top:6px}
+.contribution details{border:0;margin-top:8px}
 .contribution summary,.contribution .textlink{
   font:610 16px/1.4 InterTight,Arial,sans-serif;letter-spacing:0;
-  width:fit-content;display:flex;gap:12px;padding:11px 0;text-decoration:none;
+  display:flex;align-items:center;gap:12px;padding:11px 0;text-decoration:none;
 }
-.contribution .textlink{margin-top:6px}
+.contribution .textlink{margin-top:6px;width:fit-content}
 .contribution .textlink:after{content:"↑";font:20px/1 var(--mono)}
-.contribution summary:after{font-size:21px}
+.contribution summary{border-top:1px solid #4a625e;min-height:48px}
+.contribution summary:after{font-size:24px;margin-left:auto}
 .contribution summary:after,.contribution .textlink:after{color:#ff8551}
 .contribution summary:hover,.contribution .textlink:hover{text-decoration:underline;text-underline-offset:5px}
-.contribution details p,.trace{font-size:16px;margin-top:12px;color:#d2ded7}
-.trace{counter-reset:step}
-.trace li{position:relative;padding:0 0 18px 42px;counter-increment:step}
-.trace li:before{content:"0"counter(step);position:absolute;left:0;top:0;color:#ff9465;font-family:var(--mono)}
-.trace b{display:block;color:white}
+.achievements{font-size:16px;line-height:1.52;color:#e0e9e5;margin:5px 0 0;padding-left:1.15em;list-style:square}
+.achievements li{padding-left:.25em}
+.achievements li+li{margin-top:13px}
+.achievements li::marker{color:#ff905f}
 .skills{display:grid;grid-template-columns:26% 74%}
 .skill-index>div{border-top:1px solid var(--line);padding:22px 0;display:grid;grid-template-columns:40% 60%;align-items:baseline}
 .skill-index>div:first-child{border:0;padding-top:6px}
@@ -153,7 +153,7 @@ footer{color:white;background:var(--ink)}
 .end{border-top:1px solid #97978f;justify-content:space-between;padding:16px 0}
 @media (prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth}
-  details[open] .row-body,details[open] .case-copy,#fieldnote[data-open] div{animation:reveal .19s ease-out}
+  details[open] .achievements,details[open] .row-body,details[open] .case-copy,#fieldnote[data-open] div{animation:reveal .19s ease-out}
   @keyframes reveal{from{opacity:0;transform:translateY(5px)}}
 }
 @media(max-width:1030px){
@@ -176,7 +176,7 @@ footer{color:white;background:var(--ink)}
   #menu[aria-expanded=false]:not([hidden])+nav{display:none}
   .hero{grid-template-columns:1fr;padding:0 0 16px}
   .intro{padding:35px 0 12px}
-  h1{font-size:min(14.35vw,86px)}
+  h1{font-size:min(10.35vw,68px)}
   .intro p{max-width:34em;margin:17px 0 0}
   .intro p+p{margin:10px 0 20px}
   .action{font-size:17px;padding:13px 19px;gap:22px}
