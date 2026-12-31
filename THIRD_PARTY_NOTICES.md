@@ -1,16 +1,9 @@
-# Third-Party Notices
+# Credits
 
-## Vanta.js Birds
+Inter Tight and IBM Plex Mono are distributed under the SIL Open Font License. License texts accompany the WOFF2 files in assets/fonts. The Latin font subsets were obtained through Fontsource.
 
-This portfolio includes a local minified copy of the Vanta.js Birds effect (`scripts/vendor/vanta.birds.min.js`). The effect is a third-party WebGL visual and is not original portfolio code.
+The ship and CubeSat are AI-generated conceptual illustrations. Neither depicts an actual installation. The packet example comes from [Osama Khadim’s FPGA telemetry system](https://github.com/crimsix-7/fpga-telemetry-system).
 
-Project: https://github.com/tengbao/vanta
-Website: https://www.vantajs.com/
+## Earlier visual effects
 
-## Three.js
-
-Vanta.js Birds runs on Three.js. This site currently loads Three.js r128 from cdnjs.
-
-Project: https://threejs.org/
-
-The portfolio's page structure, styling, accessibility behavior, navigation logic, and content presentation are separate custom work.
+The previous layout used [Vanta.js Birds](https://github.com/tengbao/vanta) and [Three.js](https://threejs.org/). The local vendor copy in scripts/vendor is retained for attribution and compatibility with older references. The current page does not load either library.

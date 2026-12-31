@@ -3,788 +3,192 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta
-    name="description"
-    content="Portfolio of Osama Khadim, a Computer Engineering graduate focused on embedded systems, software development, industrial automation and controls, FPGA systems, and data."
-  >
-  <meta name="theme-color" content="#07111d">
-
   <title>Osama Khadim | Computer Engineer</title>
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
-
-  <!-- Technology icons used in the Skills section -->
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-  >
-
-  <!-- Site styles -->
+  <meta name="description" content="Osama Khadim, Computer Engineering graduate. Explore embedded systems, offshore ice detection, industrial controls, FPGA telemetry, software and data projects.">
+  <meta name="theme-color" content="#f3f3ed">
+  <link rel="preload" href="assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/site.js" defer></script>
 </head>
-
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <!-- Header -->
-  <header class="site-header" data-header>
-    <a class="brand" href="#home" aria-label="Osama Khadim home">
-      <span class="brand-mark">OK</span>
-      <span class="brand-copy">
-        <strong>Osama Khadim</strong>
-        <small>Computer Engineer</small>
-      </span>
-    </a>
-
-    <button
-      class="nav-toggle"
-      type="button"
-      aria-expanded="false"
-      aria-controls="primary-nav"
-      data-nav-toggle
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-      <span class="sr-only">Toggle navigation</span>
-    </button>
-
-    <nav
-      class="site-nav"
-      id="primary-nav"
-      aria-label="Primary navigation"
-      data-nav
-    >
-      <a href="#home">Home</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <a
-        class="nav-cta"
-        href="https://github.com/crimsix-7"
-        target="_blank"
-        rel="noreferrer"
-      >
-        GitHub ↗
-      </a>
+<body id="home">
+<a href="#main-content" class="skip">Skip to content</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="#home" aria-label="Osama Khadim home">Osama Khadim</a>
+    <span class="discipline">Computer Engineering</span>
+    <button id="menu" aria-expanded="false" aria-controls="primary-nav" hidden>Menu</button>
+    <nav aria-label="Primary" id="primary-nav">
+      <a href="#projects">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <a href="mailto:osama.khadim12@gmail.com">Email ↗</a>
     </nav>
-  </header>
-
-
-  <main id="main-content">
-
-    <!-- Hero -->
-    <section class="hero" id="home" data-section>
-      <!-- Vanta / Three.js bird field -->
-      <div class="hero-vanta" id="bird-field" aria-hidden="true"></div>
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="hero-grid" aria-hidden="true"></div>
-
-      <div class="shell hero-layout">
-        <div class="hero-copy reveal">
-          
-
-          <h1>
-            I build systems where
-            <span>hardware, software, and data</span>
-            meet.
-          </h1>
-
-          <p class="hero-lede">
-            Computer Engineering graduate with hands-on experience across
-            embedded systems, industrial automation and controls, software
-            development, data acquisition, and data analysis.
-          </p>
-
-          <div class="hero-actions">
-            <a class="button button-primary" href="#experience">
-              View experience
-            </a>
-
-            <a class="button button-secondary" href="#projects">
-              Explore projects
-            </a>
-
-            <a
-              class="button button-secondary"
-              href="https://github.com/crimsix-7"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub ↗
-            </a>
-          </div>
-        </div>
-
-
-        <!-- Compact profile summary -->
-        <aside class="hero-card reveal" aria-label="Profile summary">
-          <div class="portrait-frame">
-            <img src="assets/profile.png" alt="Portrait of Osama Khadim">
-            <span class="portrait-scan" aria-hidden="true"></span>
-          </div>
-
-          <div class="hero-card-body">
-            <p class="mono-label">CURRENT PROFILE</p>
-            <h2>B.Eng. Computer Engineering</h2>
-            <p>Memorial University of Newfoundland</p>
-
-
-          </div>
-        </aside>
-      </div>
-    </section>
-
-
-    <!-- Experience -->
-    <section
-      class="section section-experience"
-      id="experience"
-      data-section
-    >
-      <div class="shell">
-        <div class="section-heading compact reveal">
-          <p class="eyebrow">01 / EXPERIENCE</p>
-          <h2>Engineering experience</h2>
-          <p>
-            Five engineering work terms across embedded systems,
-            automation, software, data, and IT infrastructure.
-          </p>
-        </div>
-
-        <div class="career-list">
-
-          <!-- 01 -->
-          <article class="career-row reveal">
-            <div class="career-number">01</div>
-
-            <div class="career-body">
-
-
-              <h3>Embedded Systems Engineering Student — Data Acquisition (Co-op)</h3>
-
-              <p class="career-company">
-                <strong>
-                  American Bureau of Shipping /
-                  Memorial University Research Team
-                </strong>
-              </p>
-
-              <p class="career-date">
-                SEP 2025 — DEC 2025
-                <span>·</span>
-                ST. JOHN'S, NL
-              </p>
-            </div>
-          </article>
-
-
-          <!-- 02 -->
-          <article class="career-row reveal">
-            <div class="career-number">02</div>
-
-            <div class="career-body">
-
-
-              <h3>Co-op Engineering Student</h3>
-
-              <p class="career-company">
-                <strong>
-                  Information Technology Services — Memorial University
-                </strong>
-              </p>
-
-              <p class="career-date">
-                JAN 2025 — MAY 2025
-                <span>·</span>
-                ST. JOHN'S, NL
-              </p>
-            </div>
-          </article>
-
-
-          <!-- 03 -->
-          <article class="career-row reveal">
-            <div class="career-number">03</div>
-
-            <div class="career-body">
-
-
-              <h3>Automation &amp; Controls Engineering Student (Co-op)</h3>
-
-              <p class="career-company">
-                <strong>Rio Tinto</strong>
-              </p>
-
-              <p class="career-date">
-                JAN 2024 — MAY 2024
-                <span>·</span>
-                LABRADOR CITY, NL
-              </p>
-            </div>
-          </article>
-
-
-          <!-- 04 -->
-          <article class="career-row reveal">
-            <div class="career-number">04</div>
-
-            <div class="career-body">
-
-
-              <h3>Digitalization Co-op – Software Development &amp; Data Systems</h3>
-
-              <p class="career-company">
-                <strong>Michelin</strong>
-              </p>
-
-              <p class="career-date">
-                SEP 2022 — DEC 2022
-                <span>·</span>
-                BRIDGEWATER, NS
-              </p>
-            </div>
-          </article>
-
-
-          <!-- 05 -->
-          <article class="career-row reveal">
-            <div class="career-number">05</div>
-
-            <div class="career-body">
-
-
-              <h3>Co-op Engineering Student</h3>
-
-              <p class="career-company">
-                <strong>Information Technology Services — Memorial University</strong>
-              </p>
-
-              <p class="career-date">
-                JAN 2022 — MAY 2022
-                <span>·</span>
-                ST. JOHN'S, NL
-              </p>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- Skills -->
-    <section
-      class="section section-skills"
-      id="skills"
-      data-section
-    >
-      <div class="shell">
-        <div class="section-heading compact reveal">
-          <p class="eyebrow">02 / TECHNICAL STACK</p>
-          <h2>Technical toolkit</h2>
-          <p>
-            Languages, frameworks, platforms, and engineering tools
-            used across software, data, systems, and embedded development.
-          </p>
-        </div>
-
-        <div class="tech-sections">
-
-          <!-- Programming -->
-          <article class="tech-section reveal">
-            <div class="tech-section-label">
-              <span class="tech-section-number">01</span>
-
-              <div>
-                <p class="mono-label">SOFTWARE</p>
-                <h3>Programming</h3>
-              </div>
-            </div>
-
-            <div class="tech-icon-grid">
-              <div class="tech-item">
-                <i class="devicon-c-plain colored" aria-hidden="true"></i>
-                <span>C</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>
-                <span>C++</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-csharp-plain colored" aria-hidden="true"></i>
-                <span>C#</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-python-plain colored" aria-hidden="true"></i>
-                <span>Python</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-javascript-plain colored" aria-hidden="true"></i>
-                <span>JavaScript</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-typescript-plain colored" aria-hidden="true"></i>
-                <span>TypeScript</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-java-plain colored" aria-hidden="true"></i>
-                <span>Java</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-bash-plain" aria-hidden="true"></i>
-                <span>Bash</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-matlab-plain colored" aria-hidden="true"></i>
-                <span>MATLAB</span>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- Software + Data -->
-          <article class="tech-section reveal">
-            <div class="tech-section-label">
-              <span class="tech-section-number">02</span>
-
-              <div>
-                <p class="mono-label">DEVELOPMENT · DATA</p>
-                <h3>Software &amp; Data</h3>
-              </div>
-            </div>
-
-            <div class="tech-icon-grid">
-              <div class="tech-item">
-                <i class="devicon-react-original colored" aria-hidden="true"></i>
-                <span>React</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-nodejs-plain colored" aria-hidden="true"></i>
-                <span>Node.js</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-flask-original" aria-hidden="true"></i>
-                <span>Flask</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-dot-net-plain colored" aria-hidden="true"></i>
-                <span>.NET</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-pandas-plain colored" aria-hidden="true"></i>
-                <span>Pandas</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i>
-                <span>scikit-learn</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-pytorch-original colored" aria-hidden="true"></i>
-                <span>PyTorch</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-postgresql-plain colored" aria-hidden="true"></i>
-                <span>PostgreSQL</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-redis-plain colored" aria-hidden="true"></i>
-                <span>Redis</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-mongodb-plain colored" aria-hidden="true"></i>
-                <span>MongoDB</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-apachekafka-original" aria-hidden="true"></i>
-                <span>Apache Kafka</span>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- Systems + Embedded -->
-          <article class="tech-section tech-section-featured reveal">
-            <div class="tech-section-label">
-              <span class="tech-section-number">03</span>
-
-              <div>
-                <p class="mono-label">SYSTEMS · HARDWARE</p>
-                <h3>Systems &amp; Embedded</h3>
-              </div>
-            </div>
-
-            <div class="tech-icon-grid">
-              <div class="tech-item">
-                <i class="devicon-linux-plain" aria-hidden="true"></i>
-                <span>Linux</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-ros-original" aria-hidden="true"></i>
-                <span>ROS</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-arduino-plain colored" aria-hidden="true"></i>
-                <span>Arduino</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-git-plain colored" aria-hidden="true"></i>
-                <span>Git</span>
-              </div>
-
-              <div class="tech-item">
-                <i class="devicon-github-original" aria-hidden="true"></i>
-                <span>GitHub</span>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- Projects -->
-    <section
-      class="section section-projects"
-      id="projects"
-      data-section
-    >
-      <div class="shell">
-        <div class="section-heading compact reveal">
-          <p class="eyebrow">03 / PROJECTS</p>
-          <h2>Selected work</h2>
-          <p>
-            Projects demonstrating embedded and FPGA design, software
-            development, AI/RAG, data visualization, mobile development,
-            and interactive web engineering.
-          </p>
-        </div>
-
-        <div class="project-grid">
-
-          <!-- 01 — The Midnight Labyrinth -->
-          <article class="project-card project-card-featured reveal">
-            <div class="project-media">
-              <img
-                src="assets/midnight-labyrinth.jpg"
-                alt="The Midnight Labyrinth game interface"
-              >
-              <span class="project-number">01</span>
-            </div>
-
-            <div class="project-content">
-              <h3>The Midnight Labyrinth</h3>
-              <p>
-                A five-level 2D maze game featuring progressive difficulty,
-                AI enemy pathfinding, fog of war, achievements, radar feedback,
-                traps, and player power-ups.
-              </p>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/crimsix-7/The-Midnight-Labyrinth-Game"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Repository ↗
-                </a>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- 02 — FPGA / CubeSat telemetry -->
-          <article class="project-card reveal">
-            <div class="project-media">
-              <!-- Add assets/dashboard.png before deployment. -->
-              <img
-                src="assets/dashboard.png"
-                alt="Virtual CubeSat FPGA telemetry ground-station dashboard"
-              >
-              <span class="project-number">02</span>
-            </div>
-
-            <div class="project-content">
-
-
-              <h3>Virtual CubeSat Avionics &amp; Telemetry System</h3>
-
-              <p>
-                FPGA-oriented telemetry system combining Verilog RTL,
-                CRC-protected packet generation, UART transmission, fault and
-                health-state encoding, automated verification, and a Python / Flask
-                ground-station dashboard.
-              </p>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/crimsix-7/fpga-telemetry-system"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Repository ↗
-                </a>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- 03 — Data Visualization Portfolio -->
-          <article class="project-card project-card-data reveal">
-            <div class="project-art project-art-data" aria-hidden="true">
-              <div class="data-bars">
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
-              </div>
-
-              <div class="data-orbit"></div>
-              <span class="project-number">03</span>
-            </div>
-
-            <div class="project-content">
-              <h3>Data Visualization Portfolio</h3>
-              <p>
-                Seven analysis projects covering geospatial, temporal,
-                environmental, demographic, interactive, and statistical
-                visualization techniques.
-              </p>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/crimsix-7/Data-Visualization-Portfolio"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Repository ↗
-                </a>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- 04 — Chat Multiple PDFs -->
-          <article class="project-card reveal">
-            <div class="project-media project-media-chat">
-              <img
-                src="assets/chat-pdf.png"
-                alt="Chat Multiple PDFs RAG application interface"
-              >
-              <span class="project-number">04</span>
-            </div>
-
-            <div class="project-content">
-              <h3>Chat Multiple PDFs</h3>
-              <p>
-                Built a citation-aware RAG application with Python, LangChain,
-                Google Gemini, FAISS, Streamlit, and pypdf for multi-PDF semantic
-                retrieval, grounded Q&amp;A, page-level source inspection, and
-                conversation export.
-              </p>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/crimsix-7/chat-multiple-pdfs"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Repository ↗
-                </a>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- 05 — DoctorDash -->
-          <article class="project-card reveal">
-            <div class="project-art project-art-mobile" aria-hidden="true">
-              <div class="phone-mockup">
-                <div class="phone-notch"></div>
-                <div class="phone-brand">DD</div>
-                <div class="phone-ui-line phone-ui-line-lg"></div>
-                <div class="phone-ui-line phone-ui-line-mid"></div>
-                <div class="phone-ui-line phone-ui-line-short"></div>
-
-                <div class="phone-ui-cards">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
-              </div>
-
-              <span class="project-number">05</span>
-            </div>
-
-            <div class="project-content">
-              <h3>DoctorDash</h3>
-              <p>
-                Collaboratively designed and developed as part of a four-person
-                team, DoctorDash is a full-stack mobile application for finding
-                specialized care and booking doctor appointments.
-              </p>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/Doctor-Dash/doctor_dash"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Repository ↗
-                </a>
-              </div>
-            </div>
-          </article>
-
-
-          <!-- 06 — Portfolio Website -->
-          <article class="project-card reveal">
-            <div class="project-art project-art-web" aria-hidden="true">
-              <div class="web-window">
-                <span></span>
-                <span></span>
-                <span></span>
-                <b></b>
-                <em></em>
-              </div>
-
-              <span class="project-number">06</span>
-            </div>
-
-            <div class="project-content">
-              <h3>Engineering Portfolio Website</h3>
-              <p>
-                A responsive engineering portfolio featuring customized Vanta.js
-                bird environments powered by Three.js, accessible navigation,
-                responsive layouts, and lightweight custom JavaScript interactions.
-              </p>
-
-              <div class="project-links">
-                <a
-                  href="https://github.com/crimsix-7/crimsix-7.github.io"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  GitHub profile ↗
-                </a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- Contact -->
-    <section
-      class="section section-contact"
-      id="contact"
-      data-section
-    >
-      <div class="shell contact-panel reveal">
-        <!-- Second Vanta instance: larger, deep-red birds -->
-        <div
-          class="contact-vanta"
-          id="contact-birds"
-          aria-hidden="true"
-        ></div>
-
-        <!-- Overlay keeps the text/buttons readable over the WebGL scene -->
-        <div class="contact-overlay" aria-hidden="true"></div>
-
-        <div class="contact-copy">
-          <p class="eyebrow">04 / CONTACT</p>
-          <h2>Let's build something useful.</h2>
-        </div>
-
-        <div class="contact-actions">
-          <a
-            class="button button-primary"
-            href="https://github.com/crimsix-7"
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ↗
-          </a>
-
-          <a
-            class="button button-secondary"
-            href="https://www.linkedin.com/in/osama-khadim/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn ↗
-          </a>
-
-          <a
-            class="button button-secondary"
-            href="mailto:osama.khadim12@gmail.com"
-          >
-            Email ↗
-          </a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <p>© <span data-year></span> Osama Khadim</p>
-      
+  </div>
+</header>
+<main id="main-content">
+  <section class="wrap hero" aria-labelledby="intro">
+    <div class="intro">
+      <h1 id="intro">From sensor<br>to screen.</h1>
+      <p>I build embedded systems and operator software. I connected offshore sensors to a platform for detecting sea ice.</p>
+      <a class="action" href="#offshore">View case study <span aria-hidden="true">→</span></a>
     </div>
-  </footer>
-
-
-  <!-- Vanta.js uses Three.js for the bird effects. -->
-  <script
-    src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
-    defer
-  ></script>
-
-  <script
-    src="scripts/vendor/vanta.birds.min.js"
-    defer
-  ></script>
-
-  <script
-    src="scripts/site.js"
-    defer
-  ></script>
+    <figure>
+      <div class="scene" role="group" aria-label="Illustration of offshore ice detection" aria-describedby="instructions">
+        <img class="vessel" src="assets/vessel.webp" width="1536" height="1024" alt="Engraved illustration of a research vessel surrounded by sea ice" fetchpriority="high">
+        <svg class="scan" aria-hidden="true" viewBox="0 0 800 610">
+          <defs>
+            <clipPath id="water">
+              <path d="M0 610V440L136 420 300 364 452 292 666 175 800 122V610Z"/>
+            </clipPath>
+            <linearGradient id="red" x1="0" x2="1">
+              <stop stop-color="#ff261d" stop-opacity=".87"/>
+              <stop offset="1" stop-color="#ff3728" stop-opacity=".22"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="url(#water)"><g transform="translate(300 364) scale(1 .58)">
+            <path id="beam" fill="url(#red)" stroke="#fb3e2b" stroke-width="1.5" d="M0 0 L399.28 -160.08 A430 430 0 0 1 399.28 160.08Z" transform="rotate(43)"/>
+          </g></g>
+          <g class="leader">
+            <path d="" stroke="#272c29" stroke-width="1.6" fill="none"/>
+            <rect x="12" y="55" width="228" height="46" fill="#fff" stroke="#272c29"/>
+            <text x="26" y="84">Hull sensors</text>
+          </g>
+        </svg>
+        <button class="pin bridge" data-note="display" aria-label="Bridge — see the operator display note" aria-controls="fieldnote" hidden></button>
+        <button class="pin hull" data-note="sensors" aria-label="Hull — see the sensor integration note" aria-controls="fieldnote" hidden></button>
+      </div>
+      <figcaption id="instructions">Offshore ice detection · Concept illustration</figcaption>
+    </figure>
+  </section>
+  <section class="paper" id="offshore" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="case-head">
+        <div><h2 id="caseTitle">Offshore ice detection</h2><p class="meta">Memorial University × ABS &nbsp; / &nbsp; 2025</p></div>
+        <div id="fieldnote" aria-live="polite" aria-atomic="true">
+          <div><h3>How do you restart a device at sea?</h3>
+          <p>I built tools that let operators restart a single hull-mounted device without rebooting the whole platform.</p></div>
+          <button class="dismiss" aria-label="Close field note" hidden>×</button>
+        </div>
+      </div>
+      <div class="note-links" hidden>
+        <span class="meta">Field notes</span>
+        <button data-note="trigger">Ice detection</button><button data-note="sensors">Hull sensors</button><button data-note="display">Operator display</button>
+      </div>
+      <details class="case">
+        <summary>Explore the system</summary>
+        <div class="case-copy">
+          <div><h3>The constraint</h3><p>On a research team at Memorial University working with the American Bureau of Shipping, I helped collect data for offshore ice detection. Operators needed to monitor equipment on the hull without external network coverage.</p></div>
+          <div><h3>Follow a GPS reading</h3><p>I brought GPS into a ROS acquisition system running on a Linux Intel NUC. I built the TypeScript dashboard that displayed coordinates alongside LiDAR and camera views, with updates within seconds.</p></div>
+          <div><h3>When to scan</h3><p>I automated scans when the camera model’s confidence in an ice detection passed a preset threshold. The team collected voyage data for model refinement. The red sweep illustrates detection. The actual trigger used camera images.</p></div>
+          <div><h3>Recovering at sea</h3><p>I used ROS, Python and Bash for targeted restarts. For separate hardware controls, I wrote Arduino C/C++ firmware to sequence relays for NUC power cycling and camera-cover movement.</p></div>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section class="wrap work" id="projects" aria-labelledby="workTitle">
+    <div class="section-title">
+      <h2 id="workTitle">Selected work</h2>
+      <div class="filters" aria-label="Work by discipline" role="group" hidden>
+        <button aria-pressed="true" data-filter="all">All</button>
+        <button aria-pressed="false" data-filter="embedded">Embedded</button>
+        <button aria-pressed="false" data-filter="controls">Controls</button>
+        <button aria-pressed="false" data-filter="software">Software</button>
+      </div>
+    </div>
+    <span class="sr" id="count" role="status"></span>
+    <article class="feature" data-area="embedded software">
+      <div>
+        <h3>Virtual CubeSat telemetry</h3>
+        <p>I designed an eight-byte telemetry packet in Verilog, verified its UART transmission with cocotb and Verilator, and built a Python and Flask dashboard to demonstrate the protocol.</p>
+        <div class="packet">
+          <p class="meta" id="packet-label">Example telemetry packet</p>
+          <noscript><code>A5 04 16 4E 0F 0F FE 7C</code></noscript><div class="bytes" hidden role="group" aria-labelledby="packet-label">
+            <button data-field="Header" data-info="A5 marks the beginning of a packet." aria-pressed="false">A5</button>
+            <button data-field="Packet count" data-info="04 identifies the sequence count in this example." aria-pressed="false">04</button>
+            <button data-field="Temperature" data-info="Hexadecimal 16 represents 22 °C." aria-pressed="true">16</button>
+            <button data-field="Battery" data-info="4E equals 78. Dividing by ten gives 7.8 V." aria-pressed="false">4E</button>
+            <button data-field="System status" data-info="The system health flags are set to 0F in this nominal packet." aria-pressed="false">0F</button>
+            <button data-field="Sensor status" data-info="The sensor health flags are set to 0F in this nominal packet." aria-pressed="false">0F</button>
+            <button data-field="CRC high byte" data-info="FE is the upper byte of the packet’s CRC-16 check value." aria-pressed="false">FE</button>
+            <button data-field="CRC low byte" data-info="7C completes the example’s FE7C check value." aria-pressed="false">7C</button>
+          </div>
+          <p class="decoded" aria-live="polite" aria-atomic="true"><strong>Temperature</strong> Hexadecimal 16 represents 22 °C.</p>
+        </div>
+        <a class="textlink" href="https://github.com/crimsix-7/fpga-telemetry-system">View repository ↗</a>
+        <a class="textlink" href="assets/dashboard.png">View dashboard ↗</a>
+      </div>
+      <figure><img src="assets/cubesat.webp" width="1050" height="788" loading="lazy" alt="Ink illustration of a CubeSat with panel cells and wire antennas"><figcaption>Concept illustration &nbsp; / &nbsp; Simulated FPGA system</figcaption></figure>
+    </article>
+    <details data-area="controls embedded" id="plant">
+      <summary>Industrial controls <span>Rio Tinto · PLC / HMI</span></summary>
+      <div class="row-body">
+        <div><h4>Following a field signal</h4><p>At Rio Tinto I helped trace sensor faults through PLC inputs, logic and interlocks. I modified and tested PLC logic under engineering review.</p></div>
+        <ol class="trace">
+          <li><b>Field input</b>Check the digital or analog signal at the PLC input.</li>
+          <li><b>PLC routine</b>Follow the tag through permissives and interlocks using online monitoring.</li>
+          <li><b>Operator view</b>Check how FactoryTalk View SE displays the tag, alarm or trend.</li>
+        </ol>
+      </div>
+    </details>
+    <details data-area="software controls" id="production">
+      <summary>Production &amp; material flow <span>Michelin · TypeScript / PostgreSQL</span></summary>
+      <div class="row-body">
+        <div><h4>Coordinating machine transfers</h4><p>I built a React and Node.js application for operators to record shift production, flag shortages and notify the next team when batches were ready. It reduced transfer coordination time by 50%.</p></div>
+        <div><h4>The data layer</h4><p>I migrated the platform from MongoDB to PostgreSQL, redesigned its schema, indexed frequent queries and added Redis caching. I tested the API and database together.</p></div>
+      </div>
+    </details>
+    <details data-area="software">
+      <summary>The Midnight Labyrinth <span>Game development · Unity / C#</span></summary>
+      <div class="row-body"><div><h4>Finding a path through the fog</h4><p>A five-level maze game combining enemy pathfinding, fog of war, traps and a radar mechanic. Each level changes the challenge of navigating with limited visibility.</p><a class="textlink" href="https://github.com/crimsix-7/The-Midnight-Labyrinth-Game">View repository ↗</a></div><img src="assets/midnight-labyrinth.jpg" loading="lazy" alt="The Midnight Labyrinth game menu"></div>
+    </details>
+    <details data-area="software" id="data-visualization">
+      <summary>Data visualization <span>Analysis · Python / GeoPandas</span></summary>
+      <div class="row-body"><p>Seven analyses use maps, time series and interactive plots to explore environmental, demographic and statistical questions.</p><a class="textlink" href="https://github.com/crimsix-7/Data-Visualization-Portfolio">Explore the analyses ↗</a></div>
+    </details>
+    <details data-area="software">
+      <summary>Chat Multiple PDFs <span>Document search · Python / FAISS</span></summary>
+      <div class="row-body"><div><p>I built a question-answering app that retrieves passages across PDFs and lets readers inspect the source page behind an answer. It uses LangChain, Gemini, FAISS and Streamlit.</p><a class="textlink" href="https://github.com/crimsix-7/chat-multiple-pdfs">View repository ↗</a></div><img src="assets/chat-pdf.png" loading="lazy" alt="Chat Multiple PDFs source inspection interface"></div>
+    </details>
+    <details data-area="software">
+      <summary>DoctorDash <span>Mobile · Team project</span></summary>
+      <div class="row-body"><p>As part of a four-person team, I designed and developed a full-stack mobile app for finding specialized care and booking appointments.</p><a class="textlink" href="https://github.com/Doctor-Dash/doctor_dash">View repository ↗</a></div>
+    </details>
+    <details data-area="software">
+      <summary>Engineering portfolio <span>Web · HTML / CSS / JavaScript</span></summary>
+      <div class="row-body"><p>I used a red scanning sector to illustrate ice detection. You can also read the engineering notes with a keyboard or skip straight to the case study.</p><a class="textlink" href="https://github.com/crimsix-7/crimsix-7.github.io">View repository ↗</a></div>
+    </details>
+  </section>
+  <section id="experience" class="paper">
+    <div class="wrap history">
+      <h2>Experience</h2>
+      <ol>
+        <li><span class="time">Sep – Dec 2025</span><div><h3>Memorial University × ABS</h3><p class="meta">Embedded Systems Engineering Student · St. John’s, NL</p><p>I integrated sensors, automated scan triggering and built remote recovery tools for an offshore research system.</p><a class="textlink" href="#offshore">Read the case study</a></div></li>
+        <li><span class="time">Jan – May 2025</span><div><h3>Memorial University IT Services</h3><p class="meta">Co-op Engineering Student · St. John’s, NL</p><p>I automated backup, file validation, remediation and reimaging with Python, saving technicians 13–15 minutes per machine.</p></div></li>
+        <li><span class="time">Jan – May 2024</span><div><h3>Rio Tinto</h3><p class="meta">Automation &amp; Controls Engineering Student · Labrador City, NL</p><p>I traced PLC signals, updated FactoryTalk faceplates and supported PID commissioning by monitoring process response.</p></div></li>
+        <li><span class="time">Sep – Dec 2022</span><div><h3>Michelin</h3><p class="meta">Digitalization Co-op · Bridgewater, NS</p><p>I built production software and automated Python data pipelines that processed about 5 TB of machine data each month.</p></div></li>
+        <li><span class="time">Jan – May 2022</span><div><h3>Memorial University IT Services</h3><p class="meta">Co-op Engineering Student · St. John’s, NL</p></div></li>
+      </ol>
+    </div>
+  </section>
+  <section id="skills" class="wrap skills">
+    <h2>Skills</h2>
+    <div>
+      <h3>Embedded &amp; controls</h3><p>C, C++, Verilog, Linux, ROS, Arduino, UART, Studio 5000, RSLogix 500, FactoryTalk View SE, OSIsoft PI</p>
+      <a class="textlink" href="#plant">Trace a PLC signal</a>
+      <h3>Software</h3><p>Python, TypeScript, JavaScript, Java, C#, Bash, React, Node.js, Flask, .NET, Git, GitHub</p>
+      <a class="textlink" href="#production">See the production app</a>
+      <h3>Data &amp; analysis</h3><p>SQL, PostgreSQL, Redis, MongoDB, Apache Kafka, Pandas, MATLAB, scikit-learn, PyTorch</p>
+      <a class="textlink" href="#data-visualization">Explore the data visualizations</a>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div class="profile">
+      <img src="assets/profile.png" width="180" height="198" alt="Osama Khadim" loading="lazy">
+      <div><h2>Get in touch</h2><p>Osama Khadim · B.Eng. Computer Engineering<br>Memorial University of Newfoundland</p>
+      <div class="links"><a href="mailto:osama.khadim12@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/osama-khadim/">LinkedIn ↗</a><a href="https://github.com/crimsix-7">GitHub ↗</a></div></div>
+    </div>
+    <div class="end"><span>© <span id="year"></span> Osama Khadim</span><a href="#home">Back to top ↑</a></div>
+  </div>
+</footer>
 </body>
 </html>

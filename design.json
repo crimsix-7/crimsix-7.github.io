@@ -1,0 +1,35 @@
+{
+  "name": "Osama Khadim — From sensor to screen",
+  "intent": "Technical field notes with illustrations, direct access to case studies and a discipline index.",
+  "color": {
+    "ground": "#F3F3ED", "paper": "#FFFFFF", "ink": "#141514", "muted": "#4B514F",
+    "divider": "#B1B5AD", "accent": "#FF511B", "focus": "#125ACA",
+    "sector": ["#FF261D", "#FF3728"], "contact": ["#68EDAA", "#006C44"]
+  },
+  "type": {
+    "body": "Inter Tight Variable, 18px desktop / 17px phone",
+    "technical": "IBM Plex Mono Regular, 12–18px",
+    "h1": "min(6.91vw, 119px), mobile min(14.35vw, 86px), weight 775, tracking -0.021em",
+    "h2": "clamp(42px, 4.1vw, 70px), weight 730",
+    "h3": "clamp(24px, 2.1vw, 34px)"
+  },
+  "layout": {
+    "maxWidth": 1580, "unit": "px", "margin": "clamp(24px, 4vw, 84px), 20px tablet, 15px compact",
+    "sectionGap": "clamp(54px, 6.8vw, 112px)", "heroColumns": [43,57],
+    "breakpoints": [1030,800,580,450,375,355], "stackAt": 800
+  },
+  "components": {
+    "scan": "Conceptual only. Red sector, green and corner marks for contact. The actual scan trigger was camera-based.",
+    "annotation": "Activate a target or corresponding note button. Retain text until replaced or dismissed. Escape restores focus.",
+    "index": "Show all by default. Underlined discipline filter. Native disclosures retain state.",
+    "packet": "Use the documented nominal packet from the virtual CubeSat repository. Active byte has inverted colors and an accent rule.",
+    "focus": "3px outline, 4px offset",
+    "motion": "One 4.5s demonstration interrupted by input, 62ms following time constant, 190ms detail reveal. Reduced motion uses immediate aiming and instant disclosure."
+  },
+  "references": [
+    "https://teenage.engineering/products/op-1",
+    "https://theoceancleanup.com/oceans/",
+    "https://www.pentagram.com/work",
+    "https://github.com/crimsix-7/fpga-telemetry-system"
+  ]
+}
