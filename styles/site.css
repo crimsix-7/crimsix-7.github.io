@@ -37,7 +37,8 @@ nav a,#menu,.note-links button,.filters button,.links a,.end a{padding-block:12p
 section,footer,main,.terms > li,[data-area]{scroll-margin-top:79px}
 .hero{display:grid;grid-template-columns:43% 57%;align-items:center;padding:22px 0 24px}
 .intro{position:relative;z-index:1;padding-block:30px;pointer-events:none}
-.intro p{text-wrap:pretty;font-size:clamp(18px,1.52vw,25px);letter-spacing:.005em;line-height:1.46;max-width:21em;margin:30px 0 32px}
+.intro p{text-wrap:pretty;font-size:clamp(18px,1.42vw,23px);letter-spacing:.005em;line-height:1.46;max-width:23em;margin:26px 0 0}
+.intro p+p{margin:14px 0 28px}
 .intro p,.intro h1,.action{pointer-events:auto}
 .action{display:inline-flex;align-items:center;gap:28px;padding:16px 24px;background:var(--ink);color:white;font-size:19px;font-weight:660;transition:background .18s,color .18s}
 .action span{font:24px/1 var(--mono)}
@@ -176,7 +177,8 @@ footer{color:white;background:var(--ink)}
   .hero{grid-template-columns:1fr;padding:0 0 16px}
   .intro{padding:35px 0 12px}
   h1{font-size:min(14.35vw,86px)}
-  .intro p{max-width:34em;margin:17px 0 22px}
+  .intro p{max-width:34em;margin:17px 0 0}
+  .intro p+p{margin:10px 0 20px}
   .action{font-size:17px;padding:13px 19px;gap:22px}
   .hero figure{width:100%;max-width:550px;justify-self:center;margin:0}
   figcaption{font-size:12px;text-align:center}
