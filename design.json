@@ -1,8 +1,8 @@
 {
   "name": "Osama Khadim — From sensor to screen",
-  "intent": "Technical field notes with illustrations, direct access to case studies and a discipline index.",
+  "intent": "An offshore research case opens the site. Separate dated employment history from the six repository projects. Skills link to examples in either section.",
   "color": {
-    "ground": "#F3F3ED", "paper": "#FFFFFF", "ink": "#141514", "muted": "#4B514F",
+    "ground": "#F3F3ED", "employment": "#102F2B", "employmentLinks": "#FF8551", "paper": "#FFFFFF", "ink": "#141514", "muted": "#4B514F",
     "divider": "#B1B5AD", "accent": "#FF511B", "focus": "#125ACA",
     "sector": ["#FF261D", "#FF3728"], "contact": ["#68EDAA", "#006C44"]
   },
@@ -21,9 +21,11 @@
   "components": {
     "scan": "Conceptual only. Red sector, green and corner marks for contact. The actual scan trigger was camera-based.",
     "annotation": "Activate a target or corresponding note button. Retain text until replaced or dismissed. Escape restores focus.",
-    "index": "Show all by default. Underlined discipline filter. Native disclosures retain state.",
+    "history": "Five terms grouped by team. Align dates, roles and contributions in columns of 22%, 33% and 45%. Stack the three fields on phones.",
+    "index": "Only repository projects appear here. Filter by hardware, software or data. A skills link reveals its target even when filtered.",
+    "skillIndex": "Four disciplines. Each has a compact tool list and a direct link to evidence.",
     "packet": "Use the documented nominal packet from the virtual CubeSat repository. Active byte has inverted colors and an accent rule.",
-    "focus": "3px outline, 4px offset",
+    "focus": "3px outline, 4px offset, #FFAD75 on dark sections",
     "motion": "One 4.5s demonstration interrupted by input, 62ms following time constant, 190ms detail reveal. Reduced motion uses immediate aiming and instant disclosure."
   },
   "references": [

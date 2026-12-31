@@ -21,21 +21,10 @@ menu.onclick = () => showMenu(menu.getAttribute('aria-expanded') !== 'true');
 document.addEventListener('click', e => { if (!menu.contains(e.target)) showMenu(false); });
 document.addEventListener('focusin', e => { if (!e.target.closest('header')) showMenu(false); });
 
-const study = $('.case');
-function openCase() {
-  study.open = true;
-  study.querySelector('summary').textContent = 'Inside the system';
-}
-all('a[href="#offshore"]').forEach(a => a.addEventListener('click', openCase));
-if (location.hash === '#offshore') openCase();
-study.ontoggle = () => {
-  study.querySelector('summary').textContent = study.open ? 'Inside the system' : 'Explore the system';
-};
-
 const fields = {
-  trigger: ['What triggered a scan?', 'I set up automatic scans when the camera model’s confidence in an ice detection crossed a preset threshold. The red beam illustrates that idea.'],
-  sensors: ['What came in from the hull?', 'I integrated GPS, IMU, LiDAR, GoPro and other camera feeds into a ROS acquisition system on a Linux Intel NUC.'],
-  display: ['What could the operator see?', 'I built a TypeScript dashboard with GPS coordinates, camera feeds, GoPro snapshots and LiDAR views. Operators could also start or stop acquisition.']
+  trigger: ['What triggered the scan?', 'I set up scans to start when a camera model detected ice with enough confidence. The red sweep illustrates that threshold.'],
+  sensors: ['How did the readings come together?', 'I integrated GPS, IMU, LiDAR, GoPro and other camera feeds into ROS on a Linux computer aboard the ship.'],
+  display: ['What could the operator control?', 'From the TypeScript dashboard I built, operators could start or stop recording, move the camera cover and cycle power to the onboard computer.']
 };
 const note = $('#fieldnote');
 const original = note.firstElementChild.cloneNode(true);
@@ -79,28 +68,33 @@ document.addEventListener('keydown', e => {
   } else if (!close.hidden) closeNote();
 });
 
-$('.filters').hidden = false;
 const entries = all('[data-area]');
-all('[data-filter]').forEach(button => {
-  button.onclick = () => {
-    const filter = button.dataset.filter;
-    all('[data-filter]').forEach(b => b.setAttribute('aria-pressed', b === button));
-    entries.forEach(item => {
-      item.hidden = filter !== 'all' && !item.dataset.area.split(' ').includes(filter);
-    });
-    $('#count').textContent = entries.filter(e => !e.hidden).length + ' projects shown';
-  };
-});
-// A skills link should work even if an earlier filter hid its project.
-function showProject(hash) {
-  const item = entries.find(entry => entry.id && '#' + entry.id === hash);
-  if (!item) return;
-  if (item.hidden) $('[data-filter="all"]').click();
-  item.open = true;
+const filters = all('[data-filter]');
+function filterProjects(filter) {
+  filters.forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === filter));
+  entries.forEach(item => {
+    item.hidden = filter !== 'all' && item.dataset.area !== filter;
+  });
+  const count = entries.filter(e => !e.hidden).length;
+  $('#count').textContent = count + (count === 1 ? ' project shown' : ' projects shown');
 }
-all('.skills a').forEach(a => a.addEventListener('click', () => showProject(a.hash)));
-window.addEventListener('hashchange', () => showProject(location.hash));
-showProject(location.hash);
+$('.filters').hidden = false;
+filters.forEach(button => button.onclick = () => filterProjects(button.dataset.filter));
+
+// Open deep links before native anchor scrolling measures their position.
+function revealTarget(hash) {
+  const target = document.getElementById(hash.slice(1));
+  if (!target) return;
+  if (target.matches('[data-area][hidden]')) filterProjects('all');
+  if (target.matches('details')) target.open = true;
+  if (target.matches('#offshore, .terms > li')) {
+    const detail = target.querySelector('details');
+    if (detail) detail.open = true;
+  }
+}
+all('a[href^="#"]').forEach(a => a.addEventListener('click', () => revealTarget(a.hash)));
+window.addEventListener('hashchange', () => revealTarget(location.hash));
+revealTarget(location.hash);
 
 $('#packet-label').textContent = 'Example packet · Select a byte';
 $(".bytes").hidden = false;
