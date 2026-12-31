@@ -22,9 +22,9 @@ document.addEventListener('click', e => { if (!menu.contains(e.target)) showMenu
 document.addEventListener('focusin', e => { if (!e.target.closest('header')) showMenu(false); });
 
 const fields = {
-  trigger: ['What triggered the scan?', 'I set up scans to start when a camera model detected ice with enough confidence. The red sweep illustrates that threshold.'],
-  sensors: ['How did the readings come together?', 'I integrated GPS, IMU, LiDAR, GoPro and other camera feeds into ROS on a Linux computer aboard the ship.'],
-  display: ['What could the operator control?', 'From the TypeScript dashboard I built, operators could start or stop recording, move the camera cover and cycle power to the onboard computer.']
+  trigger: ['What triggered a scan?', 'The red sweep is an illustration. At sea, I automated scans using a camera model. A scan started when the model’s confidence score for ice exceeded a preset threshold.'],
+  sensors: ['Which sensors did I integrate?', 'I used ROS to collect readings from a GPS receiver, an inertial measurement unit (IMU) and LiDAR, along with images from a GoPro and other cameras.'],
+  display: ['What could operators control?', 'I built controls into the dashboard so operators could start or stop data collection, move the camera cover and cycle power to the onboard computer.']
 };
 const note = $('#fieldnote');
 const original = note.firstElementChild.cloneNode(true);
@@ -96,7 +96,7 @@ all('a[href^="#"]').forEach(a => a.addEventListener('click', () => revealTarget(
 window.addEventListener('hashchange', () => revealTarget(location.hash));
 revealTarget(location.hash);
 
-$('#packet-label').textContent = 'Example packet · Select a byte';
+$('#packet-label').textContent = 'Hexadecimal packet · Select a byte';
 $(".bytes").hidden = false;
 const bytes = all('.bytes button');
 bytes.forEach((byte, i) => {
@@ -202,7 +202,7 @@ scene.addEventListener('pointermove',steer);
 scene.addEventListener('pointerdown',steer);
 function instructions() {
   $('#instructions').textContent = matchMedia('(pointer: coarse)').matches ?
-    'Tap the ice or a + to explore' : 'Move to scan  /  Select ice or a +';
+    'Tap an ice floe or a + marker' : 'Move to scan · Select a floe or a + marker';
 }
 instructions();
 $('.note-links').hidden = false;

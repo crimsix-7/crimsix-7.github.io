@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Osama Khadim | Computer Engineer</title>
-  <meta name="description" content="Osama Khadim, Computer Engineering graduate. Explore embedded systems, offshore ice detection, industrial controls, FPGA telemetry, software and data projects.">
+  <title>Osama Khadim | Computer Engineering Portfolio</title>
+  <meta name="description" content="Osama Khadim’s computer engineering portfolio covers offshore ice detection, industrial controls, production software and FPGA telemetry.">
   <meta name="theme-color" content="#f3f3ed">
   <link rel="preload" href="assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles/site.css">
@@ -27,8 +27,8 @@
   <section class="wrap hero" aria-labelledby="intro">
     <div class="intro">
       <h1 id="intro">From sensor<br>to screen.</h1>
-      <p>I build embedded systems and industrial software. I connected a ship’s sensors to a dashboard for monitoring sea ice.</p>
-      <a class="action" href="#offshore">Explore ice detection <span aria-hidden="true">→</span></a>
+      <p>I build embedded systems and industrial software. For an offshore ice detection study, I integrated shipboard sensors and built the operator dashboard.</p>
+      <a class="action" href="#offshore">Explore the system <span aria-hidden="true">→</span></a>
     </div>
     <figure>
       <div class="scene" role="group" aria-label="Illustration of offshore ice detection" aria-describedby="instructions">
@@ -52,8 +52,8 @@
             <text x="26" y="84">Hull sensors</text>
           </g>
         </svg>
-        <button class="pin bridge" data-note="display" aria-label="Bridge — see the operator display note" aria-controls="fieldnote" hidden></button>
-        <button class="pin hull" data-note="sensors" aria-label="Hull — see the sensor integration note" aria-controls="fieldnote" hidden></button>
+        <button class="pin bridge" data-note="display" aria-label="Bridge — explore the operator controls" aria-controls="fieldnote" hidden></button>
+        <button class="pin hull" data-note="sensors" aria-label="Hull — explore the sensor inputs" aria-controls="fieldnote" hidden></button>
       </div>
       <figcaption id="instructions">Offshore ice detection · Concept illustration</figcaption>
     </figure>
@@ -61,10 +61,10 @@
   <section class="paper" id="offshore" aria-labelledby="caseTitle">
     <div class="wrap">
       <div class="case-head">
-        <div><h2 id="caseTitle">Offshore ice detection</h2><p class="meta">Memorial University · Research co-op · 2025</p></div>
+        <div><h2 id="caseTitle">Offshore ice detection</h2><p class="meta">Memorial University · Sep–Dec 2025</p></div>
         <div id="fieldnote" aria-live="polite" aria-atomic="true">
-          <div><h3>What did the operator see?</h3>
-          <p>Operators could check the ship’s position, compare camera images with LiDAR readings and start recording from one screen.</p></div>
+          <div><h3>What could operators see?</h3>
+          <p>Operators could compare camera feeds and GoPro snapshots with LiDAR data and GPS coordinates on one screen. Updates arrived within seconds.</p></div>
           <button class="dismiss" aria-label="Close field note" hidden>×</button>
         </div>
       </div>
@@ -75,10 +75,10 @@
       <details class="case">
         <summary>How the system worked</summary>
         <div class="case-copy">
-          <div><h3>From GPS to the display</h3><p>I integrated GPS readings into ROS on an Intel NUC running Linux aboard the ship. Within seconds, the operator could see the coordinates alongside camera and LiDAR views on the TypeScript dashboard I built.</p></div>
-          <div><h3>When to record</h3><p>I programmed the system to start a scan when the camera model’s confidence in an ice detection crossed a threshold. The team collected voyage data for later model refinement. The red sweep represents this trigger.</p></div>
-          <div><h3>Restarting one device</h3><p>At sea, the team had no external network coverage. I wrote ROS, Python and Bash tools so an operator could restart a single hull-mounted device without rebooting the whole system.</p></div>
-          <div><h3>Controlling the hardware</h3><p>I wrote Arduino firmware in C/C++ to control relays. Operators could cycle power to the onboard computer or move the camera cover remotely.</p></div>
+          <div><h3>From GPS to the display</h3><p>I used the Robot Operating System (ROS) to collect GPS data on an Intel NUC running Linux. My TypeScript dashboard displayed the coordinates so operators could see the ship’s position as they reviewed the camera feeds.</p></div>
+          <div><h3>What started a scan?</h3><p>I programmed the system to start a scan whenever the camera model’s confidence score for ice exceeded a preset threshold. The red sweep illustrates that trigger. The team collected voyage data to refine the model.</p></div>
+          <div><h3>Restarting a single device</h3><p>At sea, operators needed to recover from device failures without external network coverage. I built recovery tools with ROS, Python and Bash so operators could restart one hull-mounted device without rebooting the onboard computer.</p></div>
+          <div><h3>Remote hardware control</h3><p>I wrote Arduino firmware in C/C++ that translated remote commands into timed relay sequences. Operators could cycle power to the NUC or move the camera cover from the dashboard.</p></div>
         </div>
       </details>
     </div>
@@ -92,59 +92,66 @@
       </div>
       <ol class="terms">
         <li id="research">
-          <div class="time">Sep – Dec 2025<span>St. John’s, NL</span></div>
+          <div class="time">Sep–Dec 2025<span>St. John’s, NL</span></div>
           <div class="position">
             <h3>Intelligent Systems Lab</h3>
-            <p>Embedded Systems Engineering Student</p>
+            <p>Embedded Systems Engineering Student<br>Data Acquisition</p>
             <span>Memorial University</span>
           </div>
           <div class="contribution">
-            <p>For an offshore study with the American Bureau of Shipping, I integrated GPS, motion sensors, LiDAR and cameras into ROS. I also gave operators a way to restart individual devices at sea.</p>
+            <p>For an offshore ice detection study with the American Bureau of Shipping (ABS), I integrated GPS, IMU, LiDAR and camera data into ROS. I automated startup and enabled operators to restart individual sensors remotely.</p>
             <a class="textlink" href="#offshore">Read the ice detection case study</a>
           </div>
         </li>
         <li id="workstations">
-          <div class="time"><div>Jan – May 2025<br>Jan – May 2022</div><span>St. John’s, NL</span></div>
+          <div class="time"><div>Jan–May 2025<br>Jan–May 2022</div><span>St. John’s, NL</span></div>
           <div class="position">
-            <h3>IT Services</h3>
+            <h3>Information Technology Services</h3>
             <p>Co-op Engineering Student</p>
             <span>Memorial University</span>
           </div>
           <div class="contribution">
-            <p>In 2025, I replaced a five-step workstation recovery process with a Python script. It backed up files, verified file counts, removed malware and reimaged the machine, saving technicians <strong>13–15 minutes per recovery</strong>.</p>
+            <p>In 2025, I automated a five-step process for recovering infected workstations. My Python workflow saved technicians <strong>13–15 minutes per machine</strong>.</p>
+            <details>
+              <summary>Workstation recovery and network support</summary>
+              <p>The workflow backed up files, checked file counts, removed malware and reimaged each workstation without manual intervention.</p>
+              <p>For university labs and departments, I used logs and network diagnostics to resolve DNS, DHCP, SSH and shared drive issues on Windows and Linux.</p>
+            </details>
           </div>
         </li>
         <li id="plant">
-          <div class="time">Jan – May 2024<span>Labrador City, NL</span></div>
+          <div class="time">Jan–May 2024<span>Labrador City, NL</span></div>
           <div class="position">
             <h3>Rio Tinto</h3>
-            <p>Automation &amp; Controls Engineering Student</p>
+            <p>Co-op Engineering Student<br>Automation &amp; Controls</p>
           </div>
           <div class="contribution">
-            <p>I traced sensor faults through PLC inputs and interlocks. I modified and tested PLC logic under engineering review and helped commission PID loops by monitoring how equipment responded.</p>
+            <p>I traced sensor faults through PLC inputs and interlocks. I modified and tested PLC logic under engineering review and supported PID loop commissioning by monitoring process response.</p>
             <details>
-              <summary>Trace a field signal</summary>
+              <summary>From field inputs to operator displays</summary>
               <ol class="trace">
-                <li><b>Sensor input</b>I checked the digital or analog signal at the PLC input.</li>
-                <li><b>Control logic</b>I followed the signal through the running PLC program to see which conditions allowed or blocked operation.</li>
-                <li><b>Operator display</b>I updated the tag bindings, alarms and trends that operators saw in FactoryTalk View SE.</li>
+                <li><b>Sensor input</b>I checked digital and analog inputs to see whether signals from field sensors reached the PLC.</li>
+                <li><b>Control logic</b>I monitored permissives and interlocks in the running PLC program. I used Studio 5000 for ControlLogix and CompactLogix and RSLogix 500 for SLC 500.</li>
+                <li><b>Operator display</b>I updated FactoryTalk View SE faceplates, tag bindings, alarms and trends.</li>
               </ol>
+              <p>I used OSIsoft PI to analyse equipment runtime, energy use and control performance. I documented control changes through the site’s management of change process.</p>
             </details>
           </div>
         </li>
         <li id="production">
-          <div class="time">Sep – Dec 2022<span>Bridgewater, NS</span></div>
+          <div class="time">Sep–Dec 2022<span>Bridgewater, NS</span></div>
           <div class="position">
             <h3>Michelin</h3>
             <p>Digitalization Co-op</p>
             <span>Software Development &amp; Data Systems</span>
           </div>
           <div class="contribution">
-            <p>I built an app for reporting shortages and notifying the next team when a batch of wire was ready. Operators spent <strong>50% less time</strong> coordinating transfers between machines.</p>
+            <p>I built a production app that cut the time needed to coordinate material transfers between machines <strong>by 50%</strong>. Operators could log wire type and tonnage, flag shortages and notify the next team when a batch was ready.</p>
             <details>
-              <summary>Inside the production software</summary>
-              <p>I built the operator interface in React and TypeScript with a Node.js backend. I moved production records from MongoDB to PostgreSQL, indexed frequent queries and added Redis caching.</p>
-              <p>In a separate workflow, I built Python and Pandas pipelines to process about 5 TB of machine data each month.</p>
+              <summary>Production software and data pipelines</summary>
+              <p><b>Application.</b> I built the operator interface in React and TypeScript with a Node.js backend. I migrated the data layer from MongoDB to PostgreSQL, indexed frequently queried fields and added Redis caching.</p>
+              <p><b>Data pipelines.</b> My Python and pandas pipelines processed <strong>about 5 TB of manufacturing data per month</strong>. I automated testing and deployment with GitHub Actions.</p>
+              <p><b>Quality analysis.</b> I checked labels and handled outliers in data for a model that traced defects to individual machines. The model contributed to a 15% reduction in unplanned downtime.</p>
             </details>
           </div>
         </li>
@@ -165,25 +172,25 @@
     <span class="sr" id="count" role="status"></span>
     <article class="feature" id="cubesat" data-area="hardware">
       <div>
-        <h3>Virtual CubeSat telemetry</h3>
-        <p>I designed a Verilog circuit that packs temperature, battery voltage and fault flags into eight bytes and sends them over UART.</p>
+        <h3>Virtual CubeSat Avionics &amp; Telemetry System</h3>
+        <p>I designed an FPGA telemetry system in Verilog for a simulated CubeSat. It packs temperature, battery voltage, status flags and a CRC-16 checksum into eight bytes and transmits them over UART.</p>
         <div class="packet">
           <p class="meta" id="packet-label">Example telemetry packet</p>
           <noscript><code>A5 04 16 4E 0F 0F FE 7C</code></noscript><div class="bytes" hidden role="group" aria-labelledby="packet-label">
-            <button data-field="Header" data-info="A5 marks the beginning of a packet." aria-pressed="false">A5</button>
-            <button data-field="Packet count" data-info="04 identifies the sequence count in this example." aria-pressed="false">04</button>
-            <button data-field="Temperature" data-info="16 in hexadecimal means 22 °C." aria-pressed="true">16</button>
-            <button data-field="Battery" data-info="4E equals 78. Dividing by ten gives 7.8 V." aria-pressed="false">4E</button>
-            <button data-field="System status" data-info="The system health flags are set to 0F in this example." aria-pressed="false">0F</button>
-            <button data-field="Sensor status" data-info="The sensor health flags are set to 0F in this example." aria-pressed="false">0F</button>
-            <button data-field="CRC high byte" data-info="FE is the upper byte of the packet’s CRC-16 check value." aria-pressed="false">FE</button>
-            <button data-field="CRC low byte" data-info="7C completes the example’s FE7C check value." aria-pressed="false">7C</button>
+            <button data-field="Header" data-info="0xA5 marks the start of each packet." aria-pressed="false">A5</button>
+            <button data-field="Packet count" data-info="The sequence counter reads 4 in this example." aria-pressed="false">04</button>
+            <button data-field="Temperature" data-info="0x16 is 22 in decimal. The sensor reads 22 °C." aria-pressed="true">16</button>
+            <button data-field="Battery" data-info="0x4E is 78 in decimal. In tenths of a volt, that gives 7.8 V." aria-pressed="false">4E</button>
+            <button data-field="System status" data-info="0x0F indicates normal operation with the watchdog active." aria-pressed="false">0F</button>
+            <button data-field="Sensor status" data-info="0x0F means all four sensors report normal operation." aria-pressed="false">0F</button>
+            <button data-field="CRC high byte" data-info="0xFE is the high byte of the example checksum, 0xFE7C." aria-pressed="false">FE</button>
+            <button data-field="CRC low byte" data-info="0x7C is the low byte of the example checksum, 0xFE7C." aria-pressed="false">7C</button>
           </div>
-          <p class="decoded" aria-live="polite" aria-atomic="true"><strong>Temperature</strong> 16 in hexadecimal means 22 °C.</p>
+          <p class="decoded" aria-live="polite" aria-atomic="true"><strong>Temperature</strong> 0x16 is 22 in decimal. The sensor reads 22 °C.</p>
         </div>
-        <p class="evidence">I verified the circuit with 17 tests using cocotb and Verilator. My Python and Flask dashboard simulates the same packet format.</p>
+        <p class="evidence">I verified the design with cocotb and Verilator. The 17-test suite covers packet assembly, fault handling, UART transmission and decoding. I also built a Python and Flask dashboard for fault simulation.</p>
         <a class="textlink" href="https://github.com/crimsix-7/fpga-telemetry-system">View repository ↗</a>
-        <a class="textlink" href="assets/dashboard.png">View dashboard ↗</a>
+        <a class="textlink" href="assets/dashboard.png">Dashboard image ↗</a>
       </div>
       <figure><img src="assets/cubesat.webp" width="1050" height="788" loading="lazy" alt="Ink illustration of a CubeSat with panel cells and wire antennas"><figcaption>Concept illustration &nbsp; / &nbsp; Simulated FPGA system</figcaption></figure>
     </article>
@@ -192,23 +199,23 @@
       <div class="row-body">
         <div>
           <h4>Where did the answer come from?</h4>
-          <p>I built a search tool that retrieves passages across several PDFs. Readers can open the source page behind an answer and export the conversation.</p>
+          <p>I used FAISS to retrieve passages from multiple PDFs and Gemini to answer questions about them. Readers can check the source text, filename and page number, then export the conversation as Markdown or PDF.</p>
           <a class="textlink" href="https://github.com/crimsix-7/chat-multiple-pdfs">View repository ↗</a>
         </div>
-        <img src="assets/chat-pdf.png" loading="lazy" alt="Source page and answer in the document search interface">
+        <img src="assets/chat-pdf.png" loading="lazy" alt="Ask Multiple PDFs start screen with PDF upload controls and a question field">
       </div>
     </details>
     <details data-area="data" id="data-visualization">
-      <summary>Data visualization <span>Maps and time series · Python / GeoPandas</span></summary>
+      <summary>Data Visualization Portfolio <span>Maps and time series · Python / GeoPandas</span></summary>
       <div class="row-body">
-        <p>I used maps, time series and interactive charts to explore geographic and demographic patterns across seven analyses.</p>
+        <p>In one of seven analyses, I compared bird observations across Newfoundland and Labrador in 2025. June had the most records, but September had the most distinct species. In another, I mapped the 2024 solar eclipse using GeoPandas and Folium.</p>
         <a class="textlink" href="https://github.com/crimsix-7/Data-Visualization-Portfolio">Explore the analyses ↗</a>
       </div>
     </details>
     <details data-area="software" id="doctordash">
-      <summary>DoctorDash <span>Mobile app · Team of four</span></summary>
+      <summary>Doctor Dash <span>Flutter · Team of four</span></summary>
       <div class="row-body">
-        <p>I worked with three teammates to design and develop a mobile app for finding a specialist and booking an appointment.</p>
+        <p>As part of a four-person team, I helped design and build a Flutter app for booking medical appointments. Patients can search by city and specialty, check a doctor’s availability and book an open time slot.</p>
         <a class="textlink" href="https://github.com/Doctor-Dash/doctor_dash">View repository ↗</a>
       </div>
     </details>
@@ -217,7 +224,7 @@
       <div class="row-body">
         <div>
           <h4>Navigating in the dark</h4>
-          <p>In this five-level maze game, fog limits how far players can see. Radar helps them find a route while enemies navigate the maze and traps block the way.</p>
+          <p>Players evade a pursuing enemy across five increasingly difficult mazes. Fog limits visibility, and the radar indicator changes as the enemy approaches. Completion time and damage taken determine which achievements players earn.</p>
           <a class="textlink" href="https://github.com/crimsix-7/The-Midnight-Labyrinth-Game">View repository ↗</a>
         </div>
         <img src="assets/midnight-labyrinth.jpg" loading="lazy" alt="The Midnight Labyrinth game menu">
@@ -226,7 +233,7 @@
     <details data-area="software" id="portfolio">
       <summary>Engineering portfolio <span>Interactive illustration · HTML / CSS / JS</span></summary>
       <div class="row-body">
-        <p>I mapped the pointer and ice to the same SVG coordinates so the scan can check which floes it touches. Touch and keyboard controls open the same notes.</p>
+        <p>I mapped the scan and the ice floes to the same SVG coordinates so the highlights stay aligned as the illustration resizes. Visitors can open the technical notes by mouse, touch or keyboard.</p>
         <a class="textlink" href="https://github.com/crimsix-7/crimsix-7.github.io">View repository ↗</a>
       </div>
     </details>
@@ -239,7 +246,7 @@
         <div><h3>Embedded systems</h3><p>C/C++, Linux, ROS, Arduino, Verilog, UART</p><a class="textlink" href="#cubesat">Decode a CubeSat packet</a></div>
         <div><h3>Industrial controls</h3><p>Studio 5000, RSLogix 500, FactoryTalk View SE, OSIsoft PI</p><a class="textlink" href="#plant">Trace a signal at Rio Tinto</a></div>
         <div><h3>Software</h3><p>TypeScript, React, Node.js, PostgreSQL, Redis</p><a class="textlink" href="#production">Read about the Michelin app</a></div>
-        <div><h3>Data analysis</h3><p>Python, Pandas, GeoPandas, scikit-learn</p><a class="textlink" href="#data-visualization">Explore seven analyses</a></div>
+        <div><h3>Data analysis</h3><p>Python, pandas, GeoPandas, scikit-learn</p><a class="textlink" href="#data-visualization">Explore seven analyses</a></div>
       </div>
     </div>
   </section>
@@ -248,7 +255,7 @@
   <div class="wrap">
     <div class="profile">
       <img src="assets/profile.png" width="180" height="198" alt="Osama Khadim" loading="lazy">
-      <div><h2>Get in touch</h2><p>Osama Khadim · B.Eng. Computer Engineering<br>Memorial University of Newfoundland</p>
+      <div><h2>Get in touch</h2><p>Osama Khadim · B.Eng. in Computer Engineering<br>Memorial University of Newfoundland · May 2026</p>
       <div class="links"><a href="mailto:osama.khadim12@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/osama-khadim/">LinkedIn ↗</a><a href="https://github.com/crimsix-7">GitHub ↗</a></div></div>
     </div>
     <div class="end"><span>© <span id="year"></span> Osama Khadim</span><a href="#home">Back to top ↑</a></div>
